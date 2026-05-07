@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env
+.env
+
+# Instance / DB
+instance/
+*.db
+*.sqlite
+
+# Uploads & generated files
+app/static/uploads/posters/*
+!app/static/uploads/posters/.gitkeep
+app/static/certificates/*
+!app/static/certificates/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
